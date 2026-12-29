@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.gradle/
+coverage/
+.env
+.env.*
+!.env.example
+.idea/
+*.log
+Thumbs.db
