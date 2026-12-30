@@ -5,7 +5,7 @@ const FUENTE_TEXTO = '"Source Sans 3 Variable", system-ui, sans-serif'
 
 const titulo = { fontFamily: FUENTE_TITULOS, fontWeight: 700 }
 
-export const theme = createTheme({
+export const tema = createTheme({
   palette: {
     primary: { main: '#8E2430' },
     secondary: { main: '#7A611C' },
