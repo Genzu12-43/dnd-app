@@ -9,9 +9,9 @@ Cada objetivo está pensado para una hora de trabajo.
 - [x] 3. Armar el tablero de GitHub Projects
 - [x] 4. Crear `frontend/` con Vite, React y TypeScript
 - [x] 5. Configurar ESLint y Prettier
-- [x] 6. Instalar MUI y crear `theme.ts`
-- [x] 7. Crear las carpetas `app/`, `shared/` y `features/`
-- [ ] 8. Configurar Vitest y Testing Library
+- [x] 6. Instalar MUI y crear `tema.ts`
+- [x] 7. Crear las carpetas `app/`, `compartido/` y `funcionalidades/`
+- [x] 8. Configurar Vitest y Testing Library
 - [ ] 9. Configurar react-i18next en español e inglés
 
 ## 2. Diseño base
