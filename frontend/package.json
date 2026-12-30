@@ -19,8 +19,10 @@
     "@fontsource-variable/alegreya": "^6.0.1",
     "@fontsource-variable/source-sans-3": "^6.0.1",
     "@mui/material": "^9.6.0",
+    "i18next": "^27.2.17",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.5"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
