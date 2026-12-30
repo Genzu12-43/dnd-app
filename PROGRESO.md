@@ -12,7 +12,7 @@ Cada objetivo está pensado para una hora de trabajo.
 - [x] 6. Instalar MUI y crear `tema.ts`
 - [x] 7. Crear las carpetas `app/`, `compartido/` y `funcionalidades/`
 - [x] 8. Configurar Vitest y Testing Library
-- [ ] 9. Configurar react-i18next en español e inglés
+- [x] 9. Configurar react-i18next en español e inglés
 
 ## 2. Diseño base
 
